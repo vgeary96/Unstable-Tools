@@ -29,6 +29,7 @@ public class ModItemTagsProvider extends ItemTagsProvider {
 
         tag(ItemTags.BOW_ENCHANTABLE).add(ModItems.UNSTABLE_BOW);
         tag(ItemTags.MINING_ENCHANTABLE).add(ModItems.UNSTABLE_SHEARS);
+        tag(ItemTags.EQUIPPABLE_ENCHANTABLE).add(ModItems.UNSTABLE_ELYTRA);
 
         tag(ItemTags.HEAD_ARMOR).add(ModItems.UNSTABLE_HELMET);
         tag(ItemTags.CHEST_ARMOR).add(ModItems.UNSTABLE_CHESTPLATE);

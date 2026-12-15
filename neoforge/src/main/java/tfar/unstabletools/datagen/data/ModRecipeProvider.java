@@ -62,6 +62,14 @@ public class ModRecipeProvider extends RecipeProvider {
                 .pattern("  #")
                 .pattern(" #X").pattern("# X").unlockedBy("has_string", has(Items.STRING)).save(consumer);
 
+        ShapedRecipeBuilder.shaped(RecipeCategory.TRANSPORTATION, ModItems.UNSTABLE_ELYTRA)
+                .define('#', ModItems.UNSTABLE_INGOT)
+                .define('E', Items.ELYTRA)
+                .define('O', Items.OBSIDIAN)
+                .pattern("#O#")
+                .pattern(" E ")
+                .unlockedBy("has_elytra", has(Items.ELYTRA)).save(consumer);
+
         ShapedRecipeBuilder.shaped(RecipeCategory.COMBAT, ModItems.UNSTABLE_BOW).define('#', ModItems.UNSTABLE_INGOT)
                 .define('X', Items.STRING).pattern(" #X").pattern("# X").pattern(" #X")
                 .unlockedBy("has_string", has(Items.STRING)).save(consumer);

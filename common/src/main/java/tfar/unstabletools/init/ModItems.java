@@ -2,6 +2,7 @@ package tfar.unstabletools.init;
 
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.util.Unit;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.Unbreakable;
 import tfar.unstabletools.UnstableTier;
@@ -38,6 +39,23 @@ public class ModItems {
     public boolean isEnchantable(ItemStack pStack) {
         return true;
     }};
+    public static final Item UNSTABLE_ELYTRA = new ElytraItem(new Item.Properties()
+            .durability(432)
+            .component(DataComponents.UNBREAKABLE, new Unbreakable(true))
+    ) {
+        @Override
+        public boolean isEnchantable(ItemStack pStack) {
+            return true;
+        }
+
+        public boolean canElytraFly(ItemStack stack, LivingEntity entity) {
+            return true;
+        }
+
+        public boolean elytraFlightTick(ItemStack stack, LivingEntity entity, int flightTicks) {
+            return true;
+        }
+    };
     public static final Item UNSTABLE_PICKAXE = new PickaxeItem(UNSTABLE, new Item.Properties()
             .attributes(PickaxeItem.createAttributes(UNSTABLE, 1, -2.8F))
             .component(DataComponents.UNBREAKABLE, new Unbreakable(true))

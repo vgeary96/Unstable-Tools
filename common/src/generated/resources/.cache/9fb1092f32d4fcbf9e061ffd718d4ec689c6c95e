@@ -1,4 +1,4 @@
-// 1.21.1	2024-12-28T18:00:23.6652522	Recipes
+// 1.21.1	2026-12-15T01:03:58.459086234	Recipes
 b1d5bd125c9d7b55286274db3f09bd125134faab data/unstabletools/advancement/recipes/combat/unstable_boots.json
 83787fd6575620437fc702c0907ec8c6bcd7ef14 data/unstabletools/advancement/recipes/combat/unstable_bow.json
 688aed817e9dbe044243374a955a4d4bd601c119 data/unstabletools/advancement/recipes/combat/unstable_chestplate.json
@@ -15,6 +15,7 @@ e355b2891c0ab8d63b1286e2f9d9a9c8e33327e7 data/unstabletools/advancement/recipes/
 23107d442e943566b52d5c96ac33c7c18f7539c5 data/unstabletools/advancement/recipes/tools/unstable_pickaxe.json
 611a7c56bae912cb3001f783ff62d46f7980889e data/unstabletools/advancement/recipes/tools/unstable_shears.json
 7921262bac132c032bf7167531a1cf3c4ecf262e data/unstabletools/advancement/recipes/tools/unstable_shovel.json
+17c1be1c8138ce3b4b9b48f13e49210e36ae9f68 data/unstabletools/advancement/recipes/transportation/unstable_elytra.json
 05a7d5bde63932ac1e8a9511bf0cbd37b161f723 data/unstabletools/recipe/ethereal_glass.json
 ca100f8b4ad254104e4d40acfc304a608eeae320 data/unstabletools/recipe/stable_unstable_ingot.json
 1217430498a6d4da0606ae8bb9cded6883cb5ae6 data/unstabletools/recipe/unstable_axe.json
@@ -22,6 +23,7 @@ b98b823d3b9c80ff823fc5898f530a874e661031 data/unstabletools/recipe/unstable_bloc
 c8823dae45e29885baf141b8cb720cb32e673800 data/unstabletools/recipe/unstable_boots.json
 8cc7a457518a272dd803d028ed172a9de22aa064 data/unstabletools/recipe/unstable_bow.json
 c8b8c4f9d89465f51f16cc8669e55dc9882f9bbf data/unstabletools/recipe/unstable_chestplate.json
+7684ca4711bf505e078a642e0b5536f631cca919 data/unstabletools/recipe/unstable_elytra.json
 2b4fee6b4c4acf2f7da73d69250c6a4caa337287 data/unstabletools/recipe/unstable_fishing_rod.json
 32841267eb033e6a24fb6bdfb185064ac4048c4a data/unstabletools/recipe/unstable_helmet.json
 5fe12ae62b45e72660218efae2f244a8001a6b86 data/unstabletools/recipe/unstable_hoe.json
