@@ -64,6 +64,7 @@ public class UnstableToolsForge {
     MinecraftForge.EVENT_BUS.addListener(this::onItemDrop);
     MinecraftForge.EVENT_BUS.addListener(this::playertick);
     MinecraftForge.EVENT_BUS.addListener(this::onContainerClose);
+    MinecraftForge.EVENT_BUS.addListener(UnstableToolsForge::onSacrifice);
     IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
     bus.addListener(this::registerBlock);
     bus.addListener(Datagen::gather);
@@ -98,7 +99,7 @@ public class UnstableToolsForge {
         NonNullList<ItemStack> mainInventory = player.getInventory().items;
         for (int i = 0; i < mainInventory.size(); i++) {
             final ItemStack stack = mainInventory.get(i);
-            if (stack.getItem() != ModItems.division_sign && stack.getItem() != ModItems.division_sign)
+            if (stack.getItem() != ModItems.INACTIVE_DIVISION_SIGN && stack.getItem() != ModItems.division_sign)
                 continue;
             ItemStack newStack = new ItemStack(ModItems.division_sign);
             newStack.getOrCreateTag().putInt(DivisionSignItem.USES, Config.ServerConfig.uses.get());
