@@ -41,7 +41,7 @@ public class ItemUnstableHoe extends HoeItem {
           return InteractionResult.SUCCESS;
         }
       }
-    return InteractionResult.PASS;
+    return super.useOn(context);
   }
 
   @Override

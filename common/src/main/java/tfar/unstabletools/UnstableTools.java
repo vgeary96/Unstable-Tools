@@ -120,7 +120,7 @@ public class UnstableTools {
         NonNullList<ItemStack> mainInventory = player.getInventory().items;
         for (int i = 0; i < mainInventory.size(); i++) {
             final ItemStack stack = mainInventory.get(i);
-            if (stack.getItem() != ModItems.INACTIVE_DIVISION_SIGN)
+            if (stack.getItem() != ModItems.INACTIVE_DIVISION_SIGN && stack.getItem() != ModItems.division_sign)
                 continue;
             ItemStack newStack = new ItemStack(ModItems.division_sign);
             newStack.set(ModDataComponents.USES, Config.ServerConfig.uses.get());

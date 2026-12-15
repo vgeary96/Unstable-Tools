@@ -20,8 +20,9 @@ public class ItemUnstableAxe extends AxeItem {
 
   @Override
   public void inventoryTick(ItemStack stack, Level worldIn, Entity entity, int itemSlot, boolean isSelected) {
-    if (!isSelected || !(entity instanceof Player) || worldIn.isClientSide) return;
-    ((Player) entity).getFoodData().eat(1, 0.2F);
+    if (!(entity instanceof Player player) || worldIn.isClientSide) return;
+    if (!isSelected && player.getOffhandItem() != stack) return;
+    player.getFoodData().eat(1, 0.2F);
   }
 
   //@Override
@@ -31,7 +32,7 @@ public class ItemUnstableAxe extends AxeItem {
       if (livingEntity.getType().is(EntityTypeTags.UNDEAD))
         entity.hurt(player.damageSources().playerAttack(player), ModItems.UNSTABLE.getAttackDamageBonus());
       else livingEntity.heal(ModItems.UNSTABLE.getAttackDamageBonus());
-      player.addEffect(new MobEffectInstance(MobEffects.HUNGER,20,4));
+      player.addEffect(new MobEffectInstance(MobEffects.HUNGER, 300, 4));
     }
     return true;
   }
