@@ -25,13 +25,16 @@ public class ModClient {
       if (living == null) {
         return 0.0F;
       } else {
-        return living.getUseItem() != stack ? 0.0F : (stack.getUseDuration(living) - living.getUseItemRemainingTicks()) / 20.0F;
+        return living.getUseItem() != stack ? 0.0F : (stack.getUseDuration(living) - living.getUseItemRemainingTicks()) / 45.0F;
       }
     };
+    public static final ClampedItemPropertyFunction PULLING = (stack, level, living, seed) ->
+        living != null && living.isUsingItem() && living.getUseItem() == stack ? 1.0F : 0.0F;
 
 
     public static void setup() {
         ItemProperties.register(ModItems.UNSTABLE_FISHING_ROD, ResourceLocation.parse("cast"), ModClient.FISHING);
-        ItemProperties.register(ModItems.UNSTABLE_BOW,ResourceLocation.parse("pull"), ModClient.PULL);
+        ItemProperties.register(ModItems.UNSTABLE_BOW, ResourceLocation.parse("pull"), ModClient.PULL);
+        ItemProperties.register(ModItems.UNSTABLE_BOW, ResourceLocation.parse("pulling"), ModClient.PULLING);
     }
 }

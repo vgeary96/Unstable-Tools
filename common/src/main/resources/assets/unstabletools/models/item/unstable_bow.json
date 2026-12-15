@@ -35,14 +35,14 @@
     {
       "predicate": {
         "pulling": 1,
-        "pull": 1.5
+        "pull": 0.45
       },
       "model": "unstabletools:item/unstable_bow_pulling_1"
     },
     {
       "predicate": {
         "pulling": 1,
-        "pull": 2.5
+        "pull": 0.9
       },
       "model": "unstabletools:item/unstable_bow_pulling_2"
     }
